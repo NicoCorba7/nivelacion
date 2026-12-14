@@ -1,6 +1,6 @@
 const header = document.querySelector("header");
-const nav = document.querySelector("nav");
-const footer = document.querySelector("footer");
+const nav = document.querySelector("#nav");
+const footer = document.querySelector(".footer");
 
 if (header) {
   header.innerHTML = `
